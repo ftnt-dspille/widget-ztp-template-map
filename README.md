@@ -1,6 +1,6 @@
 # ztpTemplateMap
 
-FortiSOAR widget for the ZTP Flow 2 template map: sources, templates, actions and profiles on one board.
+FortiSOAR widget for the ZTPF template map: sources, templates, actions and profiles on one board.
 
 - Profile, action, template and data source columns, in an order the user can change (kept per browser).
 - Focus a card to see its links; a card's details open from the card.
